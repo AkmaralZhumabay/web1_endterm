@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Paper & Pages | Books </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <a class="logo" href="index.html">
+                <img src="images/logo.png" alt="Paper & Pages Logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav ms-4 me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"> Home </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="books.html"> Books </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html"> Cart </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"> Contact </a>
+                    </li>
+                </ul>
+
+                <a href="cart.html" class="signup-btn"> View cart </a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Heading -->
+    <section class="page-heading">
+        <h1> Our Book Collection </h1>
+        <p> Find your next favorite story. </p>
+    </section>
+
+    <!-- Search -->
+    <div class="mb-4">
+        <input type="text" id="bookSearch"
+            class="catalog-search"
+            placeholder="Search by title or author...">
+    </div>
+
+    <!-- Category Filters -->
+    <div class="mb-4">
+        <button class="filter-btn active" data-category="all"> All </button>
+        <button class="filter-btn" data-category="classic"> Classic </button>
+        <button class="filter-btn" data-category="fantasy"> Fantasy </button>
+        <button class="filter-btn" data-category="psychology"> Psychology </button>
+        <button class="filter-btn" data-category="detective"> Detective </button>
+    </div>
+
+    <!-- Book collection -->
+    <div class="row g-4" id="bookList">
+
+        <!-- Book 1 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="detective"
+            data-title="The Adventures of Sherlock Holmes"
+            data-author="Conan Doyle">
+
+            <div class="book-card text-center">
+
+                <img src="images/sherlock-holmes.jpg"
+                    alt="The Adventures of Sherlock Holmes book cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">The Adventures of Sherlock Holmes</h3>
+                <p class="book-author">Conan Doyle</p>
+                <p class="book-price">4,300 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="sherlock-holmes">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="The Adventures of Sherlock Holmes"
+                    data-description="A collection of mysteries solved by the brilliant detective Sherlock Holmes and his companion Dr. Watson.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="fantasy"
+            data-title="The Cruel Prince"
+            data-author="Holly Black">
+
+            <div class="book-card text-center">
+
+                <img src="images/cruel-prince.jpg"
+                    alt="The Cruel Prince cover" class="book-cover">
+
+                <div class="rating">★★★★☆</div>
+                <h3 class="book-title">The Cruel Prince</h3>
+                <p class="book-author">Holly Black</p>
+                <p class="book-price">4,500 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="cruel-prince">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="The Cruel Prince"
+                    data-description="A mortal girl grows up in the dangerous world of faeries, where power, betrayal and ambition rule.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="psychology"
+            data-title="The Richest Man in Babylon"
+            data-author="George S. Clason">
+
+            <div class="book-card text-center">
+
+                <img src="images/richest-man.jpg"
+                    alt="The Richest Man in Babylon cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">The Richest Man in Babylon</h3>
+                <p class="book-author">George S. Clason</p>
+                <p class="book-price">4,000 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="richest-man">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="The Richest Man in Babylon"
+                    data-description="Timeless financial lessons told through stories about saving money, building wealth and managing finances.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="detective"
+            data-title="Murder on the Orient Express"
+            data-author="Agatha Christie">
+
+            <div class="book-card text-center">
+
+                <img src="images/orient-express.jpg"
+                    alt="Murder on the Orient Express cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">Murder on the Orient Express</h3>
+                <p class="book-author">Agatha Christie</p>
+                <p class="book-price">4,200 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="orient-express">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="Murder on the Orient Express"
+                    data-description="Detective Hercule Poirot investigates a mysterious murder aboard a train, where every passenger has something to hide.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 5 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="fantasy"
+            data-title="Rise Again in 40 Days"
+            data-author="Medina Mirai">
+
+            <div class="book-card text-center">
+
+                <img src="images/rise-again-40-days.jpg"
+                    alt="Rise Again in 40 Days cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">Rise Again in 40 Days</h3>
+                <p class="book-author">Medina Mirai</p>
+                <p class="book-price">3,800 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="resurrect-40">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="Rise Again in 40 Days"
+                    data-description="After losing his life, a young boy has forty days to find and save the one person who can bring him back.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 6 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="psychology"
+            data-title="Atomic Habits"
+            data-author="James Clear">
+
+            <div class="book-card text-center">
+
+                <img src="images/atomic-habits.webp"
+                    alt="Atomic Habits cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">Atomic Habits</h3>
+                <p class="book-author">James Clear</p>
+                <p class="book-price">5,200 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="atomic-habits">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="Atomic Habits"
+                    data-description="A practical guide to building good habits, breaking bad ones and making small changes that lead to big results.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 7 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="classic"
+            data-title="Ushqan Uya (The Cradle of My Childhood)"
+            data-author="Bauyrzhan Momyshuly">
+
+            <div class="book-card text-center">
+
+                <img src="images/ushqan-uya.jpg"
+                    alt="Ushqan Uya cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">Ushqan Uya (The Cradle of My Childhood)</h3>
+                <p class="book-author">Bauyrzhan Momyshuly</p>
+                <p class="book-price">3,500 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="ushqan-uya">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="Ushqan Uya (The Cradle of My Childhood)"
+                    data-description="An autobiographical story about childhood, family, Kazakh traditions and the values that shape a person.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Book 8 -->
+        <div class="col-6 col-md-4 col-lg-3 book-item"
+            data-category="classic"
+            data-title="Crime and Punishment"
+            data-author="Fyodor Dostoevsky">
+
+            <div class="book-card text-center">
+
+                <img src="images/crime-and-punishment.jpg"
+                    alt="Crime and Punishment cover" class="book-cover">
+
+                <div class="rating">★★★★★</div>
+                <h3 class="book-title">Crime and Punishment</h3>
+                <p class="book-author">Fyodor Dostoevsky</p>
+                <p class="book-price">4,800 ₸</p>
+
+                <button class="outline-btn add-to-cart"
+                    data-book-id="crime-punishment">Add to cart</button>
+
+                <button class="btn btn-link text-dark"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookModal"
+                    data-title="Crime and Punishment"
+                    data-description="A psychological novel about crime, guilt, moral struggles and the search for redemption.">
+                    Details
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noBooks" class="text-center mt-5" style="display:none;">
+        No books found.
+    </p>
+
+    <!-- Book Details Modal -->
+    <div class="modal fade" id="bookModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle"> Book details </h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body" id="modalDescription"></div>
+
+                <div class="modal-footer">
+                    <button class="outline-btn"
+                        data-bs-dismiss="modal"> Close </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p> © 2026 Paper & Pages. All rights reserved. </p>
+            </div>
+
+            <div class="col-md-6 text-md-end">
+                <a href="index.html"> Home </a>
+                <a href="cart.html"> Cart </a>
+                <a href="contact.html"> Contact </a>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+<div id="notification"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

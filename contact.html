@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Paper & Pages | Contact </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <a class="logo" href="index.html">
+                <img src="images/logo.png" alt="Paper & Pages Logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav ms-4 me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"> Home </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="books.html"> Books </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html"> Cart </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html"> Contact </a>
+                    </li>
+                </ul>
+
+                <a href="books.html" class="signup-btn"> Explore books </a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Heading -->
+    <section class="page-heading">
+        <h1> Get in Touch </h1>
+        <p> Have a question? We'd love to hear from you. </p>
+    </section>
+
+    <div class="row g-5">
+
+        <!-- Contact Information -->
+        <div class="col-md-5">
+
+            <h2 class="section-title"> Let's talk about books. </h2>
+
+            <p class="text-muted">
+                Whether you need help with an order or want to
+                recommend a book, feel free to contact us.
+            </p>
+
+            <div class="mt-5">
+                <h5> Email </h5>
+                <p> contact@paperandpages.com </p>
+
+                <h5> Location </h5>
+                <p> Astana, Kazakhstan </p>
+
+                <h5> Working Hours </h5>
+                <p> Monday - Friday, 9:00 - 22:00 </p>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-md-7">
+
+            <form id="contactForm" class="contact-form">
+
+                <div class="mb-3">
+                    <label for="name" class="form-label"> Your Name </label>
+
+                    <input type="text" id="name"
+                        class="form-control" required
+                        minlength="2"
+                        placeholder="Enter your name">
+
+                    <div class="invalid-feedback">
+                        Please enter at least 2 characters.
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label"> Email Address </label>
+
+                    <input type="email" id="email"
+                        class="form-control" required
+                        placeholder="example@email.com">
+
+                    <div class="invalid-feedback">
+                        Please enter a valid email address.
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="subject" class="form-label"> Subject </label>
+
+                    <input type="text" id="subject"
+                        class="form-control" required
+                        placeholder="What is your question about?">
+
+                    <div class="invalid-feedback">
+                        Please enter a subject.
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label"> Message </label>
+
+                    <textarea id="message"
+                        class="form-control" required
+                        minlength="10"
+                        placeholder="Write your message..."></textarea>
+
+                    <div class="invalid-feedback">
+                        Please enter at least 10 characters.
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Send Message
+                </button>
+
+                <p id="formSuccess" class="text-success mt-3"
+                    style="display:none;">
+                    Your message has been submitted successfully!
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p> © 2026 Paper & Pages. All rights reserved. </p>
+            </div>
+
+            <div class="col-md-6 text-md-end">
+                <a href="index.html"> Home </a>
+                <a href="books.html"> Books </a>
+                <a href="cart.html"> Cart </a>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+<div id="notification"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
